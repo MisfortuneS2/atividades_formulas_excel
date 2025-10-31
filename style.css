@@ -1,0 +1,32 @@
+body{
+    text-align: center;
+    font-size: 1.5rem;
+    background-color: rgb(245, 198, 255);
+    color: rgb(116, 48, 143);
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+header{
+    margin: 1.2rem;
+}
+
+button,input{
+    color: white;
+    font-size: 1.25rem;
+    text-align: center;
+    background-color: rgb(169, 97, 185);
+    border-radius: 8px;
+    margin-top: 8px;
+}
+
+a{
+    color: rgb(116, 48, 143);
+    text-decoration: none;
+    margin: 1.2rem;
+}
+
+#resposta{
+    color: rgb(116, 48, 143);
+    font-size: 1.5rem;
+    text-align: center;
+}
